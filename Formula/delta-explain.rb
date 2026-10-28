@@ -1,28 +1,28 @@
 class DeltaExplain < Formula
   desc "Make Delta pruning visible: CLI for partition pruning and data skipping in Delta Lake"
   homepage "https://github.com/cdelmonte-zg/delta-explain"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.0/delta-explain-aarch64-apple-darwin.tar.gz"
-      sha256 "fd4188bb59d683b881b2396db7e1388361986b6778cd6df5f1a8c2bac834bcaf"
+      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.1/delta-explain-aarch64-apple-darwin.tar.gz"
+      sha256 "69f5e1dce4232f3dc6ea12e29a34c24f8f3407f20a03abb4f15ec4cc1dc8f5cd"
     end
     on_intel do
-      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.0/delta-explain-x86_64-apple-darwin.tar.gz"
-      sha256 "38326d8b8f9ec1e307b61dfd5e7bcd03676bfaf3283c0df839cc45a8f1d345da"
+      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.1/delta-explain-x86_64-apple-darwin.tar.gz"
+      sha256 "1d3a4444e0fde39e5195e40cf3cb468fbefcab71012c2048bca166fee2fd546e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.0/delta-explain-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1153efc5928248366b36e956652862c35c5b2f9bfa72b43da3c50f544c34be0f"
+      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.1/delta-explain-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2702f25c17e691336abb98cf3f866b46988a10eec601b4fa8acce43a6d750c81"
     end
     on_intel do
-      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.0/delta-explain-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "732dede043185d8f9bcbad026347602e208f469685c1eeec6a05b4bae4cdcde9"
+      url "https://github.com/cdelmonte-zg/delta-explain/releases/download/v0.8.1/delta-explain-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d0562b80abdda50de6794b18dc6cc5274d8afe0e68aaf0b520dc724b0adcc714"
     end
   end
 
