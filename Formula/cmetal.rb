@@ -1,28 +1,28 @@
 class Cmetal < Formula
   desc "Small exercises to learn advanced C concepts - inspired by rustlings"
   homepage "https://github.com/cdelmonte-zg/cmetal"
-  version "0.4.2"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.4.2/cmetal-v0.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "f25e9294782943e6c7f7a0c0729bea97437ad868652fdea63c1fd35976226d6d"
+      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.5.0/cmetal-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e1860b8289422cf76287520b599d110a1765dfe7209a91cca726786fb7524c91"
     end
     on_intel do
-      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.4.2/cmetal-v0.4.2-x86_64-apple-darwin.tar.gz"
-      sha256 "1e02cbecdf73826529b53b79875e1f45316d7c8606914a8339d0dca055094538"
+      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.5.0/cmetal-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "454d6fe6186a1ddf85c4deef8411ff032be6a6b2d12ba660ebe1d1b69364e89e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.4.2/cmetal-v0.4.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9f460e60637d275dee6a2b37ea8f60b67b2282bd9f58c60ca277e633bf2c6bdd"
+      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.5.0/cmetal-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e75994766cbfb4d609cf10ed3073b0f0ac30aa823c0983532d6d053671d40fbe"
     end
     on_intel do
-      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.4.2/cmetal-v0.4.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c9d978abce5233a001d5fd7b3cb55e3e2950f8c062436f076cebabfeacaeefcf"
+      url "https://github.com/cdelmonte-zg/cmetal/releases/download/v0.5.0/cmetal-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "61430a2dc345606758876033320cbaf99b6bfd09c7d6936eb699c65fb3941174"
     end
   end
 
